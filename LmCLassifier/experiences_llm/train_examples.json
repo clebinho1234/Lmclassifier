@@ -1,0 +1,12 @@
+[
+    {"q": "What is the capital of France?", "a": "Paris", "label": "GEOGRAPHY"},
+    {"q": "This South Dakota peak near Rapid City was named for a New York attorney, who represented mining investors", "a": "Mount Rushmore", "label": "GEOGRAPHY"},
+    {"q": "Who wrote Hamlet?", "a": "Shakespeare", "label": "LITERATURE"},
+    {"q": "Charles Dickens' \"A Tale of Two Cities\" takes place during this struggle", "a": "the French Revolution", "label": "LITERATURE"},
+    {"q": "Around 2,000 years ago, members of this large African ethnolinguistic group began settling in Angola", "a": "Bantu", "label": "HISTORY"},
+    {"q": "Centuries-long Iberian prosecution of heretics: The Spanish ____", "a": "the Spanish Inquisition", "label": "HISTORY"},
+    {"q": "When the Earth's magnetosphere interacts with this flow of charged particles from the sun, auroras are produced", "a": "the solar wind", "label": "SCIENCE"},
+    {"q": "He died on May 24, 1543, just after receiving the first copy of his book \"On the Revolutions of Heavenly Bodies\"", "a": "Nicolaus Copernicus", "label": "SCIENCE"},
+    {"q": "A 1725 notebook of compositions by this Baroque master bears the name of a wife who bore him 13 children", "a": "Johann Sebastian Bach", "label": "MUSIC"},
+    {"q": "Jim Henson's Creature Shop created a dancing pushmi-pullyu for the musical about this doctor who talks to animals", "a": "Doctor Dolittle", "label": "MUSIC"}
+]
